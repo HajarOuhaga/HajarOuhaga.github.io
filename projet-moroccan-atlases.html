@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moroccan Atlases : arganiers vus par Sentinel-2 – Hajar Ouhaga</title>
+<meta name="description" content="Arab Youth Space Hackathon 2026, Challenge 813 : détection de zones prioritaires de stress végétal et hydrique dans l’écosystème d’arganiers d’Admine avec Sentinel-2.">
+<style>
+:root{
+  --bg:#f6f8fa; --ink:#10263b; --muted:#4d6074; --line:#d3dce5; --accent:#0f6f80; --card:#ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1722; --ink:#e8eef4; --muted:#9db0c2; --line:#233546; --accent:#5cc3d4; --card:#12202e;
+    color-scheme: dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans","Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;font-size:17px}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+header.hero{position:relative;padding:56px 0 72px;overflow:hidden}
+.hero svg{position:absolute;right:-40px;top:10px;width:420px;max-width:80%;opacity:.9;z-index:0}
+.hero .in{position:relative;z-index:1}
+h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.02;margin:0 0 18px;font-weight:600;letter-spacing:-.02em}
+.hero p{max-width:34em;font-size:1.15rem;color:var(--muted);margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;margin-right:10px}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin:0 0 24px;font-weight:600}
+.proj{display:grid;grid-template-columns:1fr;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.proj h3{margin:0;font-size:1.25rem}
+.proj p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px;padding:0;list-style:none}
+.tags li{font-size:13.5px;padding:2px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--card)}
+.links a{margin-right:16px;font-weight:600;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.cols h3{margin:0 0 8px;font-size:1.05rem}
+.cols ul{margin:0;padding-left:18px;color:var(--muted)}
+.time{list-style:none;margin:0;padding:0}
+.time li{padding:0 0 18px 18px;border-left:2px solid var(--line);position:relative}
+.time li::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.time b{display:block}
+.time span{color:var(--muted)}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (prefers-reduced-motion:no-preference){
+  .hero svg path.orbit{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease-out .2s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+}
+
+article h1{font-size:clamp(1.9rem,6vw,3rem);margin:8px 0 6px}
+.meta{color:var(--muted);margin:0 0 8px}
+h2{font-size:1.35rem;margin:0 0 12px}
+section{padding:32px 0}
+ul.plain{padding-left:20px;margin:0}
+ul.plain li{margin-bottom:8px}
+figure{margin:18px 0}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{color:var(--muted);font-size:14.5px;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stats div{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:12px 14px}
+.stats b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.stats span{color:var(--muted);font-size:14.5px}
+.note{border-left:3px solid var(--accent);padding:4px 0 4px 14px;color:var(--muted);margin:16px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Navigation"><a href="index.html">Retour au portfolio</a></nav>
+  <article>
+    <h1>Moroccan Atlases : repérer les zones à inspecter dans l’écosystème d’arganiers d’Admine</h1>
+    <p class="meta">Arab Youth Space Hackathon 2026, Challenge 813 : Agriculture de précision et intelligence des cultures. Preuve de concept, 2026.</p>
+    <ul class="tags"><li>Sentinel-2</li><li>NDVI</li><li>NDMI</li><li>Python</li><li>Jupyter</li><li>Télédétection</li></ul>
+    <p class="links"><a href="https://github.com/HajarOuhaga/Moroccan-atlases">Code et notebook sur GitHub</a></p>
+
+    <section>
+      <h2>La question</h2>
+      <p>Où apparaissent des signes de stress de la végétation et de l’humidité dans l’écosystème d’arganiers d’Admine, près d’Agadir, et quelles zones faut-il inspecter en priorité sur le terrain pour orienter la gestion de l’eau ?</p>
+    </section>
+
+    <section>
+      <h2>Données et méthode</h2>
+      <ul class="plain">
+        <li><b>Données :</b> images Copernicus Sentinel-2 niveau 2A, récupérées par l’API STAC de Microsoft Planetary Computer.</li>
+        <li><b>Période étudiée :</b> janvier à octobre 2026.</li>
+        <li><b>NDVI :</b> indicateur de la vigueur (le « verdissement ») de la végétation.</li>
+        <li><b>NDMI :</b> indicateur lié à l’humidité de la végétation.</li>
+        <li><b>Nettoyage :</b> filtrage des nuages et masquage par la classification de scène, pour limiter l’effet des nuages et de leurs ombres.</li>
+        <li><b>Priorisation :</b> les pixels qui combinent des valeurs faibles de NDVI et de NDMI (seuils sur les percentiles bas) sont signalés comme prioritaires.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Résultats préliminaires</h2>
+      <div class="stats">
+        <div><b>563</b><span>pixels prioritaires</span></div>
+        <div><b>4 704</b><span>pixels valides</span></div>
+        <div><b>≈ 12 %</b><span>de la zone analysée</span></div>
+      </div>
+      <p class="note">Ces pixels sont des zones candidates à une inspection de terrain, pas des arbres confirmés comme endommagés ni des terrains touchés par la sécheresse.</p>
+      <figure><img src="https://raw.githubusercontent.com/HajarOuhaga/Moroccan-atlases/main/moroccan_atlases_priority_map_final.png" alt="Carte finale des zones prioritaires" onerror="this.parentElement.style.display='none'"><figcaption>Carte des zones prioritaires</figcaption></figure>
+    </section>
+
+    <section>
+      <h2>Limites et validation</h2>
+      <p>Les indices satellitaires sont des indicateurs indirects : ils ne peuvent pas confirmer à eux seuls l’état de santé des arbres ni un stress hydrique. Les résultats doivent être validés sur le terrain et peuvent être influencés par la saisonnalité, les différences d’occupation du sol et des nuages résiduels.</p>
+    </section>
+
+    <section>
+      <h2>Utilisation prévue et suite</h2>
+      <p>Aide à la décision préliminaire : prioriser les inspections de terrain et le suivi environnemental. Les prochaines étapes sont la validation sur le terrain et de meilleures sorties géospatiales.</p>
+      <p>Le notebook Jupyter documente l’analyse. Les données Sentinel-2 sont publiques, sous les conditions d’utilisation de Copernicus.</p>
+    </section>
+  </article>
+  <footer>© 2026 Hajar Ouhaga</footer>
+</div>
+</body>
+</html>
