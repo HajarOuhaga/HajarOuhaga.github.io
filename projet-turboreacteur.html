@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conception d’un turboréacteur sous CATIA V5 – Hajar Ouhaga</title>
+<meta name="description" content="Projet de l’ENSA Safi : conception 3D complète d’un turboréacteur avec CATIA V5, en équipe de quatre.">
+<style>
+:root{
+  --bg:#f6f8fa; --ink:#10263b; --muted:#4d6074; --line:#d3dce5; --accent:#0f6f80; --card:#ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1722; --ink:#e8eef4; --muted:#9db0c2; --line:#233546; --accent:#5cc3d4; --card:#12202e;
+    color-scheme: dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans","Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;font-size:17px}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+header.hero{position:relative;padding:56px 0 72px;overflow:hidden}
+.hero svg{position:absolute;right:-40px;top:10px;width:420px;max-width:80%;opacity:.9;z-index:0}
+.hero .in{position:relative;z-index:1}
+h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.02;margin:0 0 18px;font-weight:600;letter-spacing:-.02em}
+.hero p{max-width:34em;font-size:1.15rem;color:var(--muted);margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;margin-right:10px}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin:0 0 24px;font-weight:600}
+.proj{display:grid;grid-template-columns:1fr;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.proj h3{margin:0;font-size:1.25rem}
+.proj p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px;padding:0;list-style:none}
+.tags li{font-size:13.5px;padding:2px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--card)}
+.links a{margin-right:16px;font-weight:600;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.cols h3{margin:0 0 8px;font-size:1.05rem}
+.cols ul{margin:0;padding-left:18px;color:var(--muted)}
+.time{list-style:none;margin:0;padding:0}
+.time li{padding:0 0 18px 18px;border-left:2px solid var(--line);position:relative}
+.time li::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.time b{display:block}
+.time span{color:var(--muted)}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (prefers-reduced-motion:no-preference){
+  .hero svg path.orbit{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease-out .2s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+}
+
+article h1{font-size:clamp(1.9rem,6vw,3rem);margin:8px 0 6px}
+.meta{color:var(--muted);margin:0 0 8px}
+h2{font-size:1.35rem;margin:0 0 12px}
+section{padding:32px 0}
+ul.plain{padding-left:20px;margin:0}
+ul.plain li{margin-bottom:8px}
+figure{margin:18px 0}
+figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+figcaption{color:var(--muted);font-size:14.5px;margin-top:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.gal figure{margin:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Navigation"><a href="index.html">Retour au portfolio</a></nav>
+  <article>
+    <h1>Conception 3D d’un turboréacteur sous CATIA V5</h1>
+    <p class="meta">Projet de l’École Nationale des Sciences Appliquées de Safi, 2025. Équipe de quatre : Hajar Ouhaga, <a href="https://www.linkedin.com/in/hala-msalame-04ab0030a/">Hala Msalame</a>, <a href="https://www.linkedin.com/in/errami-laila-7993522a3/">Laila Errami</a> et Hossame Jabir. Encadrant : <a href="https://www.linkedin.com/in/mohamed-ouakarrouch-690117116/">Mohamed Ouakarrouch</a>.</p>
+    <ul class="tags"><li>CATIA V5</li><li>Modélisation 3D</li><li>Conception mécanique</li><li>Aéronautique</li></ul>
+    <figure><img src="turbo-assemblage.jpg" alt="Assemblage du turboréacteur sous CATIA V5" onerror="this.parentElement.style.display='none'"><figcaption>Assemblage du turboréacteur sous CATIA V5</figcaption></figure>
+
+    <section>
+      <h2>Objectif</h2>
+      <p>Comprendre l’architecture interne d’un turboréacteur et développer nos compétences en conception mécanique et en modélisation avancée sur CATIA V5.</p>
+    </section>
+
+    <section>
+      <h2>Ce qui a été réalisé</h2>
+      <ul class="plain">
+        <li>Modélisation 3D complète du turboréacteur, pièce par pièce, puis assemblage de l’ensemble.</li>
+        <li>Modélisation des pièces principales : entrée d’air, tuyère, cône et ailettes, roues et disques à aubes, arbre.</li>
+        <li>Fonctions de CATIA utilisées d’après les arbres de construction : esquisses, extrusions, révolutions, poches, congés d’arêtes, coques, répétitions circulaires (pour les aubes), surfaces multi-sections et hélices.</li>
+      </ul>
+      <figure><img src="turbo-assemblage-arbre.jpg" alt="Vue de l’assemblage et son arbre de spécifications" onerror="this.parentElement.style.display='none'"><figcaption>Vue de l’assemblage et son arbre de spécifications</figcaption></figure>
+    </section>
+
+    <section>
+      <h2>Galerie des pièces</h2>
+      <div class="gal">
+        <figure><img src="turbo-entree-air.jpg" alt="Entrée d’air" onerror="this.parentElement.style.display='none'"><figcaption>Entrée d’air</figcaption></figure>
+        <figure><img src="turbo-tuyere.jpg" alt="Tuyère" onerror="this.parentElement.style.display='none'"><figcaption>Tuyère</figcaption></figure>
+        <figure><img src="turbo-cone-ailettes.jpg" alt="Cône et ailettes" onerror="this.parentElement.style.display='none'"><figcaption>Cône et ailettes</figcaption></figure>
+        <figure><img src="turbo-aubes-1.jpg" alt="Roue à aubes, répétition circulaire" onerror="this.parentElement.style.display='none'"><figcaption>Roue à aubes, répétition circulaire</figcaption></figure>
+        <figure><img src="turbo-aubes-2.jpg" alt="Roue à aubes" onerror="this.parentElement.style.display='none'"><figcaption>Roue à aubes</figcaption></figure>
+        <figure><img src="turbo-roue-surfaces.jpg" alt="Roue à aubes : surfaces et courbes de construction" onerror="this.parentElement.style.display='none'"><figcaption>Roue à aubes : surfaces et courbes de construction</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Limites et suite possible</h2>
+      <p>Ce projet porte sur la conception géométrique : il ne comprend pas de calcul de performances ni de simulation. Une suite logique serait de produire les mises en plan et d’analyser l’écoulement ou la tenue mécanique de certaines pièces avec un logiciel de simulation.</p>
+    </section>
+  </article>
+  <footer>© 2026 Hajar Ouhaga</footer>
+</div>
+</body>
+</html>
